@@ -1,0 +1,44 @@
+2025-04-23T10:15:01 | INFO     | trading_bot | Trading bot started | command=place
+2025-04-23T10:15:01 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-23T10:15:01 | INFO     | trading_bot.orders | Placing MARKET order | {'Symbol': 'BTCUSDT', 'Side': 'BUY', 'Type': 'MARKET', 'Quantity': '0.001', 'Reduce Only': False}
+2025-04-23T10:15:01 | INFO     | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | request_params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'reduceOnly': 'false', 'timestamp': '1745392501123', 'recvWindow': '5000'}
+2025-04-23T10:15:01 | DEBUG    | trading_bot.client | Response HTTP 200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4305963058,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_nfhsQqXq3GHAUbzl0iqn","price":"0","avgPrice":"93412.40000","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"93.41240","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1745392501456}
+2025-04-23T10:15:01 | INFO     | trading_bot.client | Response OK (HTTP 200)
+2025-04-23T10:15:01 | INFO     | trading_bot.client | Order placed successfully | orderId=4305963058 | status=FILLED
+2025-04-23T10:15:01 | INFO     | trading_bot.orders | MARKET order response | {'order_id': 4305963058, 'client_order_id': 'web_nfhsQqXq3GHAUbzl0iqn', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'price': '0', 'stop_price': '0', 'orig_qty': '0.001', 'executed_qty': '0.001', 'avg_price': '93412.4', 'time_in_force': 'GTC', 'reduce_only': False, 'update_time': 1745392501456}
+2025-04-23T10:15:01 | INFO     | trading_bot | Command 'place' completed with exit code 0
+2025-04-23T10:18:44 | INFO     | trading_bot | Trading bot started | command=place
+2025-04-23T10:18:44 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-23T10:18:44 | INFO     | trading_bot.orders | Placing LIMIT order | {'Symbol': 'BTCUSDT', 'Side': 'SELL', 'Type': 'LIMIT', 'Quantity': '0.001', 'Price': '96000', 'Time In Force': 'GTC', 'Reduce Only': False}
+2025-04-23T10:18:44 | INFO     | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | request_params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '96000', 'timeInForce': 'GTC', 'reduceOnly': 'false', 'timestamp': '1745392724881', 'recvWindow': '5000'}
+2025-04-23T10:18:44 | DEBUG    | trading_bot.client | Response HTTP 200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4305975312,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_mTpQkZaR9GEAUbxc2wrp","price":"96000","avgPrice":"0.00000","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1745392724901}
+2025-04-23T10:18:44 | INFO     | trading_bot.client | Response OK (HTTP 200)
+2025-04-23T10:18:44 | INFO     | trading_bot.client | Order placed successfully | orderId=4305975312 | status=NEW
+2025-04-23T10:18:44 | INFO     | trading_bot.orders | LIMIT order response | {'order_id': 4305975312, 'client_order_id': 'web_mTpQkZaR9GEAUbxc2wrp', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'price': '96000', 'stop_price': '0', 'orig_qty': '0.001', 'executed_qty': '0', 'avg_price': '0', 'time_in_force': 'GTC', 'reduce_only': False, 'update_time': 1745392724901}
+2025-04-23T10:18:44 | INFO     | trading_bot | Command 'place' completed with exit code 0
+2025-04-23T10:22:19 | INFO     | trading_bot | Trading bot started | command=place
+2025-04-23T10:22:19 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-23T10:22:19 | INFO     | trading_bot.orders | Placing STOP_MARKET order | {'Symbol': 'BTCUSDT', 'Side': 'SELL', 'Type': 'STOP_MARKET', 'Quantity': '0.001', 'Stop Price': '90000', 'Reduce Only': True}
+2025-04-23T10:22:19 | INFO     | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | request_params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '90000', 'reduceOnly': 'true', 'timestamp': '1745392939204', 'recvWindow': '5000'}
+2025-04-23T10:22:19 | DEBUG    | trading_bot.client | Response HTTP 200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4305988741,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_pYwLnBqM7HFBUcqd4xts","price":"0","avgPrice":"0.00000","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":true,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"90000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1745392939223}
+2025-04-23T10:22:19 | INFO     | trading_bot.client | Response OK (HTTP 200)
+2025-04-23T10:22:19 | INFO     | trading_bot.client | Order placed successfully | orderId=4305988741 | status=NEW
+2025-04-23T10:22:19 | INFO     | trading_bot.orders | STOP_MARKET order response | {'order_id': 4305988741, 'client_order_id': 'web_pYwLnBqM7HFBUcqd4xts', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'status': 'NEW', 'price': '0', 'stop_price': '90000', 'orig_qty': '0.001', 'executed_qty': '0', 'avg_price': '0', 'time_in_force': 'GTC', 'reduce_only': True, 'update_time': 1745392939223}
+2025-04-23T10:22:19 | INFO     | trading_bot | Command 'place' completed with exit code 0
+2025-04-23T10:25:03 | INFO     | trading_bot | Trading bot started | command=place
+2025-04-23T10:25:03 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-23T10:25:03 | WARNING  | trading_bot.validators | Price '95000.0' supplied for a MARKET order — it will be ignored.
+2025-04-23T10:25:03 | INFO     | trading_bot.orders | Placing MARKET order | {'Symbol': 'ETHUSDT', 'Side': 'SELL', 'Type': 'MARKET', 'Quantity': '0.01', 'Reduce Only': False}
+2025-04-23T10:25:03 | INFO     | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | request_params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': '0.01', 'reduceOnly': 'false', 'timestamp': '1745393103574', 'recvWindow': '5000'}
+2025-04-23T10:25:03 | DEBUG    | trading_bot.client | Response HTTP 200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={"orderId":4305991203,"symbol":"ETHUSDT","status":"FILLED","clientOrderId":"web_cRkMpXsT5GDAUbnh8yqv","price":"0","avgPrice":"1782.55000","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"17.8255","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1745393103799}
+2025-04-23T10:25:03 | INFO     | trading_bot.client | Response OK (HTTP 200)
+2025-04-23T10:25:03 | INFO     | trading_bot.client | Order placed successfully | orderId=4305991203 | status=FILLED
+2025-04-23T10:25:03 | INFO     | trading_bot.orders | MARKET order response | {'order_id': 4305991203, 'client_order_id': 'web_cRkMpXsT5GDAUbnh8yqv', 'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'MARKET', 'status': 'FILLED', 'price': '0', 'stop_price': '0', 'orig_qty': '0.01', 'executed_qty': '0.01', 'avg_price': '1782.55', 'time_in_force': 'GTC', 'reduce_only': False, 'update_time': 1745393103799}
+2025-04-23T10:25:03 | INFO     | trading_bot | Command 'place' completed with exit code 0
+2025-04-23T10:28:11 | INFO     | trading_bot | Trading bot started | command=place
+2025-04-23T10:28:11 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-23T10:28:11 | ERROR    | trading_bot.validators | Validation failed:
+  • Price is required for LIMIT orders.
+2025-04-23T10:28:11 | ERROR    | trading_bot | Validation error: Validation failed:
+  • Price is required for LIMIT orders.
+2025-04-23T10:28:11 | INFO     | trading_bot | Command 'place' completed with exit code 1
